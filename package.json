@@ -1,0 +1,26 @@
+{
+  "name": "@releasestage/cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & CI/CD helper for ReleaseStage \u2014 turn any webpage or GitHub release URL into 60fps widescreen (16:9) and vertical (9:16) launch videos.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://releasestage.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthonymorey/releasestage-cli.git"
+  },
+  "bin": {
+    "releasestage": "./index.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "product-launch",
+    "launch-video",
+    "changelog",
+    "github-releases",
+    "video-automation",
+    "devrel"
+  ]
+}
